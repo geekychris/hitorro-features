@@ -35,3 +35,6 @@ Thumbs.db
 # Test outputs
 *.dictionary
 *.postings
+
+# Local Maven repository (cloudstack build)
+.mvn-repo/
